@@ -3,7 +3,9 @@
   "type_name" : "hair",
   "file" : {
     "male" : "hair/male/bedhead/",
-    "muscular" : "hair/male/bedhead/"
+    "muscular" : "hair/male/bedhead/",
+    "female" : "hair/female/bedhead/",
+    "pregnant" : "hair/female/bedhead/"
   },
   "variants": [
     "black",
