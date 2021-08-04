@@ -5,7 +5,8 @@
     "male" : "hair/male/braid/",
     "muscular" : "hair/male/braid/",
     "female" : "hair/female/braid/",
-    "pregnant" : "hair/female/braid/"
+    "pregnant" : "hair/female/braid/",
+    "child" : "hair/child/braid/"
   },
   "variants": [
     "black",
