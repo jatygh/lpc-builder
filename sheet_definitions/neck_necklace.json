@@ -3,9 +3,11 @@
   "type_name" : "necklace",
   "layer_1" : {
     "zPos" : 80,
-    "female" : "necklace/female/",
-    "teen" : "necklace/teen/",
-    "pregnant" : "necklace/female/"
+    "male" : "neck/necklace/female/",
+    "muscular": "neck/necklace/female/",
+    "female" : "neck/necklace/female/",
+    "teen" : "neck/necklace/female/",
+    "pregnant" : "neck/necklace/female/"
   },
   "variants": [
     "steel",
