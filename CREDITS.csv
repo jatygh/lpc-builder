@@ -42,15 +42,189 @@ arms/bracers/male/iron.png,,"Matthew Krohn (makrohn), Johannes Sjölund (wulax)"
 arms/bracers/male/silver.png,,"Matthew Krohn (makrohn), Johannes Sjölund (wulax)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,,,,,,,,,,,,,,,OK
 arms/bracers/male/steel.png,,"Matthew Krohn (makrohn), Johannes Sjölund (wulax)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,,,,,,,,,,,,,,,OK
 backpack,,,,,,,,,,,,,,,,,,,
-backpack/backpack,,,,,,,,,,,,,,,,,,,
-backpack/basket,,,,,,,,,,,,,,,,,,,
+backpack/backpack,trivial adjustments by bluecarrot16 to be compatible with v3 bases,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,
+backpack/backpack/female,,,,,,,,,,,,,,,,,,,
+backpack/backpack/female/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/female/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male,,,,,,,,,,,,,,,,,,,
+backpack/backpack/male/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/backpack/male/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket,"full submission is CC-BY-SA 3.0/GPL 3.0, but this item is CC0",bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,
+backpack/basket/bg,,,,,,,,,,,,,,,,,,,
+backpack/basket/bg/round.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket/bg/square.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket/fg,,,,,,,,,,,,,,,,,,,
+backpack/basket/fg/round.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket/fg/square.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
 backpack/basket_contents,,,,,,,,,,,,,,,,,,,
-backpack/basket_contents/ore,,,,,,,,,,,,,,,,,,,
-backpack/basket_contents/wood,,,,,,,,,,,,,,,,,,,
-backpack/jetpack,,,,,,,,,,,,,,,,,,,
-backpack/jetpack_fins,,,,,,,,,,,,,,,,,,,
-backpack/squarepack,,,,,,,,,,,,,,,,,,,
-backpack/straps,,,,,,,,,,,,,,,,,,,
+backpack/basket_contents/ore,"full submission is CC-BY-SA 3.0/GPL 3.0, but this item is CC0",bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,
+backpack/basket_contents/ore/bg,,,,,,,,,,,,,,,,,,,
+backpack/basket_contents/ore/bg.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/bronze.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/coal.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/copper.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/gold.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/iron.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/silver.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/steel.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/bg/tin.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg,,,,,,,,,,,,,,,,,,,
+backpack/basket_contents/ore/fg.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/bronze.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/coal.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/copper.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/gold.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/iron.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/silver.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/steel.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/ore/fg/tin.png,,bluecarrot16,CC0,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,,OK
+backpack/basket_contents/wood,this item is CC-BY-SA 3.0/GPL 3.0 because it's derived from daneeklu's log,"bluecarrot16, Daniel Eddeland (daneeklu)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,
+backpack/basket_contents/wood/bg,,,,,,,,,,,,,,,,,,,
+backpack/basket_contents/wood/bg/3_logs.png,,"bluecarrot16, Daniel Eddeland (daneeklu)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,OK
+backpack/basket_contents/wood/bg/9_logs.png,,"bluecarrot16, Daniel Eddeland (daneeklu)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,OK
+backpack/basket_contents/wood/fg,,,,,,,,,,,,,,,,,,,
+backpack/basket_contents/wood/fg/3_logs.png,,"bluecarrot16, Daniel Eddeland (daneeklu)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,OK
+backpack/basket_contents/wood/fg/9_logs.png,,"bluecarrot16, Daniel Eddeland (daneeklu)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-farming-tilesets-magic-animations-and-ui-elements,https://opengameart.org/content/lpc-more-backpacks,,,,,,,,,,,,,,OK
+backpack/jetpack,trivial adjustments by bluecarrot16 to be compatible with v3 bases,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,
+backpack/jetpack/female,,,,,,,,,,,,,,,,,,,
+backpack/jetpack/female/bronze.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack/female/gold.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack/female/steel.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack/male,,,,,,,,,,,,,,,,,,,
+backpack/jetpack/male/bronze.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack/male/gold.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack/male/steel.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins,trivial adjustments by bluecarrot16 to be compatible with v3 bases,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,
+backpack/jetpack_fins/female,,,,,,,,,,,,,,,,,,,
+backpack/jetpack_fins/female/bronze.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins/female/gold.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins/female/steel.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins/male,,,,,,,,,,,,,,,,,,,
+backpack/jetpack_fins/male/bronze.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins/male/gold.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/jetpack_fins/male/steel.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack,trivial adjustments by bluecarrot16 to be compatible with v3 bases,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,
+backpack/squarepack/female,,,,,,,,,,,,,,,,,,,
+backpack/squarepack/female/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/female/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male,,,,,,,,,,,,,,,,,,,
+backpack/squarepack/male/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/squarepack/male/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps,trivial adjustments by bluecarrot16 to be compatible with v3 bases,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,
+backpack/straps/female,,,,,,,,,,,,,,,,,,,
+backpack/straps/female/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/female/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male,,,,,,,,,,,,,,,,,,,
+backpack/straps/male/black.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/blue.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/bluegray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/forest.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/gray.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/green.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/lavender.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/leather.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/maroon.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/navy.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/orange.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/pink.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/purple.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/red.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/sky.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/tan.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/teal.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/walnut.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/white.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
+backpack/straps/male/yellow.png,,"Benjamin K. Smith (BenCreating), macmanmatty","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-backpacks,,,,,,,,,,,,,,,OK
 bauldron,,Nila122,"GPL 2.0, GPL 3.0, CC-BY-SA 3.0",https://opengameart.org/content/more-lpc-clothes-and-hair,,,,,,,,,,,,,,,
 bauldron/female,,,,,,,,,,,,,,,,,,,
 bauldron/female/_brown.png,,Nila122,"GPL 2.0, GPL 3.0, CC-BY-SA 3.0",https://opengameart.org/content/more-lpc-clothes-and-hair,,,,,,,,,,,,,,,OK
