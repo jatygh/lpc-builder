@@ -14722,7 +14722,16 @@ shadow/adult,,,,,,,,,,,,,,,,,,,
 shadow/adult/shadow.png,,drjamgo@hotmail.com,CC0,https://opengameart.org/content/shadow-for-lpc-sprite,,,,,,,,,,,,,,,OK
 shadow/child,,,,,,,,,,,,,,,,,,,
 shadow/child/shadow.png,,drjamgo@hotmail.com,CC0,https://opengameart.org/content/shadow-for-lpc-sprite,,,,,,,,,,,,,,,OK
-shield,,,,,,,,,,,,,,,,,,,
+shield,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,
+shield/crusader,,,,,,,,,,,,,,,,,,,
+shield/crusader/bg,,,,,,,,,,,,,,,,,,,
+shield/crusader/bg/crusader.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/crusader/fg,,,,,,,,,,,,,,,,,,,
+shield/crusader/fg/crusader.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/crusader/fg/female,,,,,,,,,,,,,,,,,,,
+shield/crusader/fg/female/crusader.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/crusader/fg/male,,,,,,,,,,,,,,,,,,,
+shield/crusader/fg/male/crusader.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
 shield/female,,,,,,,,,,,,,,,,,,,
 shield/female/crusader.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
 shield/female/kite_blue_blue.png,,"DarkwallLKE, Tuomo Untinen (reemax), Michael Whitlock (bigbeargames)","CC-BY-SA 3.0, GPL 2.0, GPL 3.0",https://opengameart.org/content/lpc-kite-shield,https://opengameart.org/content/lpc-shields-pack,,,,,,,,,,,,,,OK
@@ -14761,6 +14770,81 @@ shield/male/round_green.png,?,"Johannes Sjölund (wulax), Michael Whitlock (bigb
 shield/male/round_silver.png,?,"Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-shields-pack,,,,,,,,,,,,,,OK
 shield/male/round_yellow.png,?,"Johannes Sjölund (wulax), Michael Whitlock (bigbeargames), DarkwallLKE, Tuomo Untinen (reemax)","CC-BY-SA 3.0, GPL 3.0",https://opengameart.org/content/lpc-medieval-fantasy-character-sprites,https://opengameart.org/content/lpc-shields-pack,,,,,,,,,,,,,,OK
 shield/male/spartan.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/plus,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,
+shield/plus/bg,,,,,,,,,,,,,,,,,,,
+shield/plus/bg/plus.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/plus/fg,,,,,,,,,,,,,,,,,,,
+shield/plus/fg/female,,,,,,,,,,,,,,,,,,,
+shield/plus/fg/female/plus.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/plus/fg/male,,,,,,,,,,,,,,,,,,,
+shield/plus/fg/male/plus.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/plus/fg/plus.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,
+shield/scutum/paint,,,,,,,,,,,,,,,,,,,
+shield/scutum/paint/bg,,,,,,,,,,,,,,,,,,,
+shield/scutum/paint/bg/scutum.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum/paint/fg,,,,,,,,,,,,,,,,,,,
+shield/scutum/paint/fg/female,,,,,,,,,,,,,,,,,,,
+shield/scutum/paint/fg/female/scutum.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum/paint/fg/male,,,,,,,,,,,,,,,,,,,
+shield/scutum/paint/fg/male/scutum.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum/trim,,,,,,,,,,,,,,,,,,,
+shield/scutum/trim/bg,,,,,,,,,,,,,,,,,,,
+shield/scutum/trim/bg/scutum.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum/trim/fg,,,,,,,,,,,,,,,,,,,
+shield/scutum/trim/fg/female,,,,,,,,,,,,,,,,,,,
+shield/scutum/trim/fg/female/scutum_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum/trim/fg/male,,,,,,,,,,,,,,,,,,,
+shield/scutum/trim/fg/male/scutum_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum_trim,,,,,,,,,,,,,,,,,,,
+shield/scutum_trim/bg,,,,,,,,,,,,,,,,,,,
+shield/scutum_trim/bg/scutum_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum_trim/fg,,,,,,,,,,,,,,,,,,,
+shield/scutum_trim/fg/female,,,,,,,,,,,,,,,,,,,
+shield/scutum_trim/fg/female/scutum_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/scutum_trim/fg/male,,,,,,,,,,,,,,,,,,,
+shield/scutum_trim/fg/male/scutum_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/spartan,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,
+shield/spartan/bg,,,,,,,,,,,,,,,,,,,
+shield/spartan/bg/spartan.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/spartan/fg,,,,,,,,,,,,,,,,,,,
+shield/spartan/fg/female,,,,,,,,,,,,,,,,,,,
+shield/spartan/fg/female/spartan.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/spartan/fg/male,,,,,,,,,,,,,,,,,,,
+shield/spartan/fg/male/spartan.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/spartan/fg/spartan.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,
+shield/two_engrailed/bg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/bg/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/fg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/fg/female,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/fg/female/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/fg/male,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/fg/male/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/paint,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/paint/bg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/paint/bg/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/paint/fg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/paint/fg/female,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/paint/fg/female/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/paint/fg/male,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/paint/fg/male/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/trim,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/trim/bg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/trim/bg/two_engrailed.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/trim/fg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/trim/fg/female,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/trim/fg/female/two_engrailed_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed/trim/fg/male,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed/trim/fg/male/two_engrailed_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed_trim,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed_trim/bg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed_trim/bg/two_engrailed_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed_trim/fg,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed_trim/fg/female,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed_trim/fg/female/two_engrailed_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
+shield/two_engrailed_trim/fg/male,,,,,,,,,,,,,,,,,,,
+shield/two_engrailed_trim/fg/male/two_engrailed_trim.png,,"bluecarrot16, Sander Frenken (castelonia)",OGA-BY 3.0,https://opengameart.org/content/lpc-shields,,,,,,,,,,,,,,,OK
 shoulders,,,,,,,,,,,,,,,,,,,
 shoulders/epaulets,,bluecarrot16,"OGA-BY 3.0, GPL 3.0",https://opengameart.org/content/lpc-pirates,,,,,,,,,,,,,,,
 shoulders/epaulets/male,,,,,,,,,,,,,,,,,,,
