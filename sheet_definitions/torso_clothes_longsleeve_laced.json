@@ -1,10 +1,9 @@
 {
-  "name" : "Scoop",
-  "type_name" : "clothes",
-  "layer_1" : {
-    "zPos" : 35,
-    "female" : "torso/clothes/scoop_shirt/female/",
-    "pregnant" : "torso/clothes/scoop_shirt/pregnant/"
+  "name": "Longsleeve laced",
+  "type_name": "clothes",
+  "layer_1": {
+    "zPos": 35,
+    "male": "torso/clothes/longsleeve/laced/male/"
   },
   "variants": [
     "black",
