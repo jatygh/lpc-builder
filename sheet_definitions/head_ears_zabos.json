@@ -1,14 +1,14 @@
 {
-  "name" : "Side Wolf Ears",
-  "type_name" : "beastly_ears",
+  "name" : "Side Cat Ears",
+  "type_name" : "ears",
   "layer_1" : {
     "zPos" : 130,
-    "male" : "head/ears/beastly/lykon/universal/adult/",
-    "muscular" : "head/ears/beastly/lykon/universal/adult/",
-    "female" : "head/ears/beastly/lykon/universal/adult/",
-    "teen" : "head/ears/beastly/lykon/universal/adult/",
-    "pregnant" : "head/ears/beastly/lykon/universal/adult/",
-    "child" : "head/ears/beastly/lykon/universal/child/"
+    "male" : "head/ears/zabos/adult/",
+    "muscular" : "head/ears/zabos/adult/",
+    "female" : "head/ears/zabos/adult/",
+    "teen" : "head/ears/zabos/adult/",
+    "pregnant" : "head/ears/zabos/adult/",
+    "child" : "head/ears/zabos/child/"
   },
   "variants": [
     "blonde",

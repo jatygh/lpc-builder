@@ -1,14 +1,14 @@
 {
-  "name" : "Side Cat Ears",
-  "type_name" : "beastly_ears",
+  "name" : "Feather Ears",
+  "type_name" : "ears",
   "layer_1" : {
     "zPos" : 130,
-    "male" : "head/ears/beastly/zabos/universal/adult/",
-    "muscular" : "head/ears/beastly/zabos/universal/adult/",
-    "female" : "head/ears/beastly/zabos/universal/adult/",
-    "teen" : "head/ears/beastly/zabos/universal/adult/",
-    "pregnant" : "head/ears/beastly/zabos/universal/adult/",
-    "child" : "head/ears/beastly/zabos/universal/child/"
+    "male" : "head/ears/avyon/adult/",
+    "muscular" : "head/ears/avyon/adult/",
+    "female" : "head/ears/avyon/adult/",
+    "teen" : "head/ears/avyon/adult/",
+    "pregnant" : "head/ears/avyon/adult/",
+    "child" : "head/ears/avyon/child/"
   },
   "variants": [
     "blonde",
