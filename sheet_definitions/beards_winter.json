@@ -1,10 +1,13 @@
 {
-  "name": "Winter",
+  "name": "Winter Beard",
   "type_name": "beard",
   "layer_1": {
     "zPos": 110,
-    "male": "beards/winter/male/",
-    "muscular": "beards/winter/male/"
+    "male": "beards/winter/adult/",
+    "female": "beards/winter/adult/",
+    "muscular": "beards/winter/adult/",
+    "teen": "beards/winter/adult/",
+    "pregnant": "beards/winter/adult/"
   },
   "variants": [
     "blonde",
