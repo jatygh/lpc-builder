@@ -1,0 +1,40 @@
+{
+  "name": "Heater Shield (Adjusted / Expanded) Trim",
+  "type_name": "shield_trim",
+  "layer_1": {
+    "zPos": 115,
+    "male": "shield/heater/trim/universal/",
+    "muscular": "shield/heater/trim/universal/",
+    "female": "shield/heater/trim/universal/",
+    "pregnant": "shield/heater/trim/universal/",
+    "teen": "shield/heater/trim/universal/"
+  },
+  "variants": [
+    "brass",
+    "bronze",
+    "copper",
+    "gold",
+    "iron",
+    "silver",
+    "steel"
+  ],
+  "animations": [
+    "spellcast",
+    "thrust",
+    "walk",
+    "slash",
+    "shoot",
+    "hurt",
+    "watering",
+    "idle",
+    "jump",
+    "run",
+    "sit",
+    "emote",
+    "climb",
+    "combat",
+    "1h_slash",
+    "1h_backslash",
+    "1h_halfslash"
+  ]
+}
