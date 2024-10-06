@@ -1,13 +1,13 @@
 {
-  "name": "Trench coat",
-  "type_name": "jacket",
+  "name": "Suspenders",
+  "type_name": "overalls",
   "layer_1": {
-    "zPos": 55,
-    "male": "torso/jacket/suspenders/male/",
-    "muscular": "torso/jacket/suspenders/male/",
-    "female": "torso/jacket/suspenders/female/",
-    "pregnant": "torso/jacket/suspenders/female/",
-    "teen": "torso/jacket/suspenders/teen/"
+    "zPos": 38,
+    "male": "torso/aprons/suspenders/male/",
+    "muscular": "torso/aprons/suspenders/male/",
+    "female": "torso/aprons/suspenders/female/",
+    "pregnant": "torso/aprons/suspenders/female/",
+    "teen": "torso/aprons/suspenders/teen/"
   },
   "variants": [
     "black",
