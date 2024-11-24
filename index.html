@@ -55769,7 +55769,7 @@
 				</li>
 
 				<!-- Belt -->
-				<li data-required="male,muscular,female,teen" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering">
+				<li data-required="male,muscular,female,teen">
 					<span class="condensed">Waist</span>
 					<ul>
 <li data-required="male,female,teen" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering"><span class="condensed">Leather Belt</span><ul><li><input type="radio" id="belt-none" name="belt"> <label for="belt-none">No belt</label></li><li>
@@ -56453,296 +56453,448 @@
   </label>
 </li>
 </ul></li>
-<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering"><span class="condensed">Obi</span><ul><li><input type="radio" id="sash-none" name="sash"> <label for="sash-none">No sash</label></li><li>
+
+						<!-- Obi -->
+						<li data-required="male,female,muscular,pregnant,teen">
+							<span class="condensed">Obi</span>
+							<ul>
+<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering,idle,jump,run,sit,emote,climb,combat,1h_slash,1h_backslash,1h_halfslash"><span class="condensed">Obi</span><ul><li><input type="radio" id="sash-none" name="sash"> <label for="sash-none">No sash</label></li><li>
   <label for="sash-Obi_black">
-    <input type="radio" id="sash-Obi_black" name="sash" parentName="Obi" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/black.png" data-layer_1_female="torso/waist/obi/universal/female/black.png" data-layer_1_teen="torso/waist/obi/universal/male/black.png" data-layer_1_muscular="torso/waist/obi/universal/male/black.png" data-layer_1_pregnant="torso/waist/obi/universal/female/black.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_black" name="sash" parentName="Obi" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/black.png" data-layer_1_female="torso/waist/obi/thin/black.png" data-layer_1_teen="torso/waist/obi/thin/black.png" data-layer_1_muscular="torso/waist/obi/male/black.png" data-layer_1_pregnant="torso/waist/obi/thin/black.png"  [CHECKED]>
     <span>black</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_blue">
-    <input type="radio" id="sash-Obi_blue" name="sash" parentName="Obi" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/blue.png" data-layer_1_female="torso/waist/obi/universal/female/blue.png" data-layer_1_teen="torso/waist/obi/universal/male/blue.png" data-layer_1_muscular="torso/waist/obi/universal/male/blue.png" data-layer_1_pregnant="torso/waist/obi/universal/female/blue.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_blue" name="sash" parentName="Obi" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/blue.png" data-layer_1_female="torso/waist/obi/thin/blue.png" data-layer_1_teen="torso/waist/obi/thin/blue.png" data-layer_1_muscular="torso/waist/obi/male/blue.png" data-layer_1_pregnant="torso/waist/obi/thin/blue.png"  [CHECKED]>
     <span>blue</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_bluegray">
-    <input type="radio" id="sash-Obi_bluegray" name="sash" parentName="Obi" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/bluegray.png" data-layer_1_female="torso/waist/obi/universal/female/bluegray.png" data-layer_1_teen="torso/waist/obi/universal/male/bluegray.png" data-layer_1_muscular="torso/waist/obi/universal/male/bluegray.png" data-layer_1_pregnant="torso/waist/obi/universal/female/bluegray.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_bluegray" name="sash" parentName="Obi" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/bluegray.png" data-layer_1_female="torso/waist/obi/thin/bluegray.png" data-layer_1_teen="torso/waist/obi/thin/bluegray.png" data-layer_1_muscular="torso/waist/obi/male/bluegray.png" data-layer_1_pregnant="torso/waist/obi/thin/bluegray.png"  [CHECKED]>
     <span>bluegray</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_brown">
-    <input type="radio" id="sash-Obi_brown" name="sash" parentName="Obi" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/brown.png" data-layer_1_female="torso/waist/obi/universal/female/brown.png" data-layer_1_teen="torso/waist/obi/universal/male/brown.png" data-layer_1_muscular="torso/waist/obi/universal/male/brown.png" data-layer_1_pregnant="torso/waist/obi/universal/female/brown.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_brown" name="sash" parentName="Obi" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/brown.png" data-layer_1_female="torso/waist/obi/thin/brown.png" data-layer_1_teen="torso/waist/obi/thin/brown.png" data-layer_1_muscular="torso/waist/obi/male/brown.png" data-layer_1_pregnant="torso/waist/obi/thin/brown.png"  [CHECKED]>
     <span>brown</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_charcoal">
-    <input type="radio" id="sash-Obi_charcoal" name="sash" parentName="Obi" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/charcoal.png" data-layer_1_female="torso/waist/obi/universal/female/charcoal.png" data-layer_1_teen="torso/waist/obi/universal/male/charcoal.png" data-layer_1_muscular="torso/waist/obi/universal/male/charcoal.png" data-layer_1_pregnant="torso/waist/obi/universal/female/charcoal.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_charcoal" name="sash" parentName="Obi" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/charcoal.png" data-layer_1_female="torso/waist/obi/thin/charcoal.png" data-layer_1_teen="torso/waist/obi/thin/charcoal.png" data-layer_1_muscular="torso/waist/obi/male/charcoal.png" data-layer_1_pregnant="torso/waist/obi/thin/charcoal.png"  [CHECKED]>
     <span>charcoal</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_forest">
-    <input type="radio" id="sash-Obi_forest" name="sash" parentName="Obi" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/forest.png" data-layer_1_female="torso/waist/obi/universal/female/forest.png" data-layer_1_teen="torso/waist/obi/universal/male/forest.png" data-layer_1_muscular="torso/waist/obi/universal/male/forest.png" data-layer_1_pregnant="torso/waist/obi/universal/female/forest.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_forest" name="sash" parentName="Obi" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/forest.png" data-layer_1_female="torso/waist/obi/thin/forest.png" data-layer_1_teen="torso/waist/obi/thin/forest.png" data-layer_1_muscular="torso/waist/obi/male/forest.png" data-layer_1_pregnant="torso/waist/obi/thin/forest.png"  [CHECKED]>
     <span>forest</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_gray">
-    <input type="radio" id="sash-Obi_gray" name="sash" parentName="Obi" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/gray.png" data-layer_1_female="torso/waist/obi/universal/female/gray.png" data-layer_1_teen="torso/waist/obi/universal/male/gray.png" data-layer_1_muscular="torso/waist/obi/universal/male/gray.png" data-layer_1_pregnant="torso/waist/obi/universal/female/gray.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_gray" name="sash" parentName="Obi" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/gray.png" data-layer_1_female="torso/waist/obi/thin/gray.png" data-layer_1_teen="torso/waist/obi/thin/gray.png" data-layer_1_muscular="torso/waist/obi/male/gray.png" data-layer_1_pregnant="torso/waist/obi/thin/gray.png"  [CHECKED]>
     <span>gray</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_green">
-    <input type="radio" id="sash-Obi_green" name="sash" parentName="Obi" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/green.png" data-layer_1_female="torso/waist/obi/universal/female/green.png" data-layer_1_teen="torso/waist/obi/universal/male/green.png" data-layer_1_muscular="torso/waist/obi/universal/male/green.png" data-layer_1_pregnant="torso/waist/obi/universal/female/green.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_green" name="sash" parentName="Obi" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/green.png" data-layer_1_female="torso/waist/obi/thin/green.png" data-layer_1_teen="torso/waist/obi/thin/green.png" data-layer_1_muscular="torso/waist/obi/male/green.png" data-layer_1_pregnant="torso/waist/obi/thin/green.png"  [CHECKED]>
     <span>green</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_lavender">
-    <input type="radio" id="sash-Obi_lavender" name="sash" parentName="Obi" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/lavender.png" data-layer_1_female="torso/waist/obi/universal/female/lavender.png" data-layer_1_teen="torso/waist/obi/universal/male/lavender.png" data-layer_1_muscular="torso/waist/obi/universal/male/lavender.png" data-layer_1_pregnant="torso/waist/obi/universal/female/lavender.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_lavender" name="sash" parentName="Obi" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/lavender.png" data-layer_1_female="torso/waist/obi/thin/lavender.png" data-layer_1_teen="torso/waist/obi/thin/lavender.png" data-layer_1_muscular="torso/waist/obi/male/lavender.png" data-layer_1_pregnant="torso/waist/obi/thin/lavender.png"  [CHECKED]>
     <span>lavender</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_leather">
-    <input type="radio" id="sash-Obi_leather" name="sash" parentName="Obi" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/leather.png" data-layer_1_female="torso/waist/obi/universal/female/leather.png" data-layer_1_teen="torso/waist/obi/universal/male/leather.png" data-layer_1_muscular="torso/waist/obi/universal/male/leather.png" data-layer_1_pregnant="torso/waist/obi/universal/female/leather.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_leather" name="sash" parentName="Obi" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/leather.png" data-layer_1_female="torso/waist/obi/thin/leather.png" data-layer_1_teen="torso/waist/obi/thin/leather.png" data-layer_1_muscular="torso/waist/obi/male/leather.png" data-layer_1_pregnant="torso/waist/obi/thin/leather.png"  [CHECKED]>
     <span>leather</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_maroon">
-    <input type="radio" id="sash-Obi_maroon" name="sash" parentName="Obi" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/maroon.png" data-layer_1_female="torso/waist/obi/universal/female/maroon.png" data-layer_1_teen="torso/waist/obi/universal/male/maroon.png" data-layer_1_muscular="torso/waist/obi/universal/male/maroon.png" data-layer_1_pregnant="torso/waist/obi/universal/female/maroon.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_maroon" name="sash" parentName="Obi" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/maroon.png" data-layer_1_female="torso/waist/obi/thin/maroon.png" data-layer_1_teen="torso/waist/obi/thin/maroon.png" data-layer_1_muscular="torso/waist/obi/male/maroon.png" data-layer_1_pregnant="torso/waist/obi/thin/maroon.png"  [CHECKED]>
     <span>maroon</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_navy">
-    <input type="radio" id="sash-Obi_navy" name="sash" parentName="Obi" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/navy.png" data-layer_1_female="torso/waist/obi/universal/female/navy.png" data-layer_1_teen="torso/waist/obi/universal/male/navy.png" data-layer_1_muscular="torso/waist/obi/universal/male/navy.png" data-layer_1_pregnant="torso/waist/obi/universal/female/navy.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_navy" name="sash" parentName="Obi" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/navy.png" data-layer_1_female="torso/waist/obi/thin/navy.png" data-layer_1_teen="torso/waist/obi/thin/navy.png" data-layer_1_muscular="torso/waist/obi/male/navy.png" data-layer_1_pregnant="torso/waist/obi/thin/navy.png"  [CHECKED]>
     <span>navy</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_orange">
-    <input type="radio" id="sash-Obi_orange" name="sash" parentName="Obi" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/orange.png" data-layer_1_female="torso/waist/obi/universal/female/orange.png" data-layer_1_teen="torso/waist/obi/universal/male/orange.png" data-layer_1_muscular="torso/waist/obi/universal/male/orange.png" data-layer_1_pregnant="torso/waist/obi/universal/female/orange.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_orange" name="sash" parentName="Obi" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/orange.png" data-layer_1_female="torso/waist/obi/thin/orange.png" data-layer_1_teen="torso/waist/obi/thin/orange.png" data-layer_1_muscular="torso/waist/obi/male/orange.png" data-layer_1_pregnant="torso/waist/obi/thin/orange.png"  [CHECKED]>
     <span>orange</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_pink">
-    <input type="radio" id="sash-Obi_pink" name="sash" parentName="Obi" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/pink.png" data-layer_1_female="torso/waist/obi/universal/female/pink.png" data-layer_1_teen="torso/waist/obi/universal/male/pink.png" data-layer_1_muscular="torso/waist/obi/universal/male/pink.png" data-layer_1_pregnant="torso/waist/obi/universal/female/pink.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_pink" name="sash" parentName="Obi" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/pink.png" data-layer_1_female="torso/waist/obi/thin/pink.png" data-layer_1_teen="torso/waist/obi/thin/pink.png" data-layer_1_muscular="torso/waist/obi/male/pink.png" data-layer_1_pregnant="torso/waist/obi/thin/pink.png"  [CHECKED]>
     <span>pink</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_purple">
-    <input type="radio" id="sash-Obi_purple" name="sash" parentName="Obi" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/purple.png" data-layer_1_female="torso/waist/obi/universal/female/purple.png" data-layer_1_teen="torso/waist/obi/universal/male/purple.png" data-layer_1_muscular="torso/waist/obi/universal/male/purple.png" data-layer_1_pregnant="torso/waist/obi/universal/female/purple.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_purple" name="sash" parentName="Obi" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/purple.png" data-layer_1_female="torso/waist/obi/thin/purple.png" data-layer_1_teen="torso/waist/obi/thin/purple.png" data-layer_1_muscular="torso/waist/obi/male/purple.png" data-layer_1_pregnant="torso/waist/obi/thin/purple.png"  [CHECKED]>
     <span>purple</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_red">
-    <input type="radio" id="sash-Obi_red" name="sash" parentName="Obi" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/red.png" data-layer_1_female="torso/waist/obi/universal/female/red.png" data-layer_1_teen="torso/waist/obi/universal/male/red.png" data-layer_1_muscular="torso/waist/obi/universal/male/red.png" data-layer_1_pregnant="torso/waist/obi/universal/female/red.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_red" name="sash" parentName="Obi" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/red.png" data-layer_1_female="torso/waist/obi/thin/red.png" data-layer_1_teen="torso/waist/obi/thin/red.png" data-layer_1_muscular="torso/waist/obi/male/red.png" data-layer_1_pregnant="torso/waist/obi/thin/red.png"  [CHECKED]>
     <span>red</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_rose">
-    <input type="radio" id="sash-Obi_rose" name="sash" parentName="Obi" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/rose.png" data-layer_1_female="torso/waist/obi/universal/female/rose.png" data-layer_1_teen="torso/waist/obi/universal/male/rose.png" data-layer_1_muscular="torso/waist/obi/universal/male/rose.png" data-layer_1_pregnant="torso/waist/obi/universal/female/rose.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_rose" name="sash" parentName="Obi" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/rose.png" data-layer_1_female="torso/waist/obi/thin/rose.png" data-layer_1_teen="torso/waist/obi/thin/rose.png" data-layer_1_muscular="torso/waist/obi/male/rose.png" data-layer_1_pregnant="torso/waist/obi/thin/rose.png"  [CHECKED]>
     <span>rose</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_sky">
-    <input type="radio" id="sash-Obi_sky" name="sash" parentName="Obi" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/sky.png" data-layer_1_female="torso/waist/obi/universal/female/sky.png" data-layer_1_teen="torso/waist/obi/universal/male/sky.png" data-layer_1_muscular="torso/waist/obi/universal/male/sky.png" data-layer_1_pregnant="torso/waist/obi/universal/female/sky.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_sky" name="sash" parentName="Obi" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/sky.png" data-layer_1_female="torso/waist/obi/thin/sky.png" data-layer_1_teen="torso/waist/obi/thin/sky.png" data-layer_1_muscular="torso/waist/obi/male/sky.png" data-layer_1_pregnant="torso/waist/obi/thin/sky.png"  [CHECKED]>
     <span>sky</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_slate">
-    <input type="radio" id="sash-Obi_slate" name="sash" parentName="Obi" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/slate.png" data-layer_1_female="torso/waist/obi/universal/female/slate.png" data-layer_1_teen="torso/waist/obi/universal/male/slate.png" data-layer_1_muscular="torso/waist/obi/universal/male/slate.png" data-layer_1_pregnant="torso/waist/obi/universal/female/slate.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_slate" name="sash" parentName="Obi" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/slate.png" data-layer_1_female="torso/waist/obi/thin/slate.png" data-layer_1_teen="torso/waist/obi/thin/slate.png" data-layer_1_muscular="torso/waist/obi/male/slate.png" data-layer_1_pregnant="torso/waist/obi/thin/slate.png"  [CHECKED]>
     <span>slate</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_tan">
-    <input type="radio" id="sash-Obi_tan" name="sash" parentName="Obi" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/tan.png" data-layer_1_female="torso/waist/obi/universal/female/tan.png" data-layer_1_teen="torso/waist/obi/universal/male/tan.png" data-layer_1_muscular="torso/waist/obi/universal/male/tan.png" data-layer_1_pregnant="torso/waist/obi/universal/female/tan.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_tan" name="sash" parentName="Obi" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/tan.png" data-layer_1_female="torso/waist/obi/thin/tan.png" data-layer_1_teen="torso/waist/obi/thin/tan.png" data-layer_1_muscular="torso/waist/obi/male/tan.png" data-layer_1_pregnant="torso/waist/obi/thin/tan.png"  [CHECKED]>
     <span>tan</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_teal">
-    <input type="radio" id="sash-Obi_teal" name="sash" parentName="Obi" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/teal.png" data-layer_1_female="torso/waist/obi/universal/female/teal.png" data-layer_1_teen="torso/waist/obi/universal/male/teal.png" data-layer_1_muscular="torso/waist/obi/universal/male/teal.png" data-layer_1_pregnant="torso/waist/obi/universal/female/teal.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_teal" name="sash" parentName="Obi" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/teal.png" data-layer_1_female="torso/waist/obi/thin/teal.png" data-layer_1_teen="torso/waist/obi/thin/teal.png" data-layer_1_muscular="torso/waist/obi/male/teal.png" data-layer_1_pregnant="torso/waist/obi/thin/teal.png"  [CHECKED]>
     <span>teal</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_walnut">
-    <input type="radio" id="sash-Obi_walnut" name="sash" parentName="Obi" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/walnut.png" data-layer_1_female="torso/waist/obi/universal/female/walnut.png" data-layer_1_teen="torso/waist/obi/universal/male/walnut.png" data-layer_1_muscular="torso/waist/obi/universal/male/walnut.png" data-layer_1_pregnant="torso/waist/obi/universal/female/walnut.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_walnut" name="sash" parentName="Obi" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/walnut.png" data-layer_1_female="torso/waist/obi/thin/walnut.png" data-layer_1_teen="torso/waist/obi/thin/walnut.png" data-layer_1_muscular="torso/waist/obi/male/walnut.png" data-layer_1_pregnant="torso/waist/obi/thin/walnut.png"  [CHECKED]>
     <span>walnut</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_white">
-    <input type="radio" id="sash-Obi_white" name="sash" parentName="Obi" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/white.png" data-layer_1_female="torso/waist/obi/universal/female/white.png" data-layer_1_teen="torso/waist/obi/universal/male/white.png" data-layer_1_muscular="torso/waist/obi/universal/male/white.png" data-layer_1_pregnant="torso/waist/obi/universal/female/white.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_white" name="sash" parentName="Obi" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/white.png" data-layer_1_female="torso/waist/obi/thin/white.png" data-layer_1_teen="torso/waist/obi/thin/white.png" data-layer_1_muscular="torso/waist/obi/male/white.png" data-layer_1_pregnant="torso/waist/obi/thin/white.png"  [CHECKED]>
     <span>white</span>
   </label>
 </li>
 <li>
   <label for="sash-Obi_yellow">
-    <input type="radio" id="sash-Obi_yellow" name="sash" parentName="Obi" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/universal/male/yellow.png" data-layer_1_female="torso/waist/obi/universal/female/yellow.png" data-layer_1_teen="torso/waist/obi/universal/male/yellow.png" data-layer_1_muscular="torso/waist/obi/universal/male/yellow.png" data-layer_1_pregnant="torso/waist/obi/universal/female/yellow.png"  [CHECKED]>
+    <input type="radio" id="sash-Obi_yellow" name="sash" parentName="Obi" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=65 data-layer_1_male="torso/waist/obi/male/yellow.png" data-layer_1_female="torso/waist/obi/thin/yellow.png" data-layer_1_teen="torso/waist/obi/thin/yellow.png" data-layer_1_muscular="torso/waist/obi/male/yellow.png" data-layer_1_pregnant="torso/waist/obi/thin/yellow.png"  [CHECKED]>
     <span>yellow</span>
   </label>
 </li>
 </ul></li>
-<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering"><span class="condensed">Obi Knot</span><ul><li><input type="radio" id="sash_tie-none" name="sash_tie"> <label for="sash_tie-none">No sash_tie</label></li><li>
-  <label for="sash_tie-Obi_Knot_black">
-    <input type="radio" id="sash_tie-Obi_Knot_black" name="sash_tie" parentName="Obi Knot" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/black.png" data-layer_1_female="torso/waist/obi_knot/universal/female/black.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/black.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/black.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/black.png"  [CHECKED]>
+<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering,idle,jump,run,sit,emote,climb,combat,1h_slash,1h_backslash,1h_halfslash"><span class="condensed">Obi Knot Left</span><ul><li><input type="radio" id="sash_tie-none" name="sash_tie"> <label for="sash_tie-none">No sash_tie</label></li><li>
+  <label for="sash_tie-Obi_Knot_Left_black">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_black" name="sash_tie" parentName="Obi Knot Left" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/black.png" data-layer_1_female="torso/waist/obi/knot/left/thin/black.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/black.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/black.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/black.png"  [CHECKED]>
     <span>black</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_blue">
-    <input type="radio" id="sash_tie-Obi_Knot_blue" name="sash_tie" parentName="Obi Knot" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/blue.png" data-layer_1_female="torso/waist/obi_knot/universal/female/blue.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/blue.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/blue.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/blue.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_blue">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_blue" name="sash_tie" parentName="Obi Knot Left" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/blue.png" data-layer_1_female="torso/waist/obi/knot/left/thin/blue.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/blue.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/blue.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/blue.png"  [CHECKED]>
     <span>blue</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_bluegray">
-    <input type="radio" id="sash_tie-Obi_Knot_bluegray" name="sash_tie" parentName="Obi Knot" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/bluegray.png" data-layer_1_female="torso/waist/obi_knot/universal/female/bluegray.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/bluegray.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/bluegray.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/bluegray.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_bluegray">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_bluegray" name="sash_tie" parentName="Obi Knot Left" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/bluegray.png" data-layer_1_female="torso/waist/obi/knot/left/thin/bluegray.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/bluegray.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/bluegray.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/bluegray.png"  [CHECKED]>
     <span>bluegray</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_brown">
-    <input type="radio" id="sash_tie-Obi_Knot_brown" name="sash_tie" parentName="Obi Knot" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/brown.png" data-layer_1_female="torso/waist/obi_knot/universal/female/brown.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/brown.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/brown.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/brown.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_brown">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_brown" name="sash_tie" parentName="Obi Knot Left" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/brown.png" data-layer_1_female="torso/waist/obi/knot/left/thin/brown.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/brown.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/brown.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/brown.png"  [CHECKED]>
     <span>brown</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_charcoal">
-    <input type="radio" id="sash_tie-Obi_Knot_charcoal" name="sash_tie" parentName="Obi Knot" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/charcoal.png" data-layer_1_female="torso/waist/obi_knot/universal/female/charcoal.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/charcoal.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/charcoal.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/charcoal.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_charcoal">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_charcoal" name="sash_tie" parentName="Obi Knot Left" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/charcoal.png" data-layer_1_female="torso/waist/obi/knot/left/thin/charcoal.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/charcoal.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/charcoal.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/charcoal.png"  [CHECKED]>
     <span>charcoal</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_forest">
-    <input type="radio" id="sash_tie-Obi_Knot_forest" name="sash_tie" parentName="Obi Knot" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/forest.png" data-layer_1_female="torso/waist/obi_knot/universal/female/forest.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/forest.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/forest.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/forest.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_forest">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_forest" name="sash_tie" parentName="Obi Knot Left" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/forest.png" data-layer_1_female="torso/waist/obi/knot/left/thin/forest.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/forest.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/forest.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/forest.png"  [CHECKED]>
     <span>forest</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_gray">
-    <input type="radio" id="sash_tie-Obi_Knot_gray" name="sash_tie" parentName="Obi Knot" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/gray.png" data-layer_1_female="torso/waist/obi_knot/universal/female/gray.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/gray.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/gray.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/gray.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_gray">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_gray" name="sash_tie" parentName="Obi Knot Left" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/gray.png" data-layer_1_female="torso/waist/obi/knot/left/thin/gray.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/gray.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/gray.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/gray.png"  [CHECKED]>
     <span>gray</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_green">
-    <input type="radio" id="sash_tie-Obi_Knot_green" name="sash_tie" parentName="Obi Knot" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/green.png" data-layer_1_female="torso/waist/obi_knot/universal/female/green.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/green.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/green.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/green.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_green">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_green" name="sash_tie" parentName="Obi Knot Left" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/green.png" data-layer_1_female="torso/waist/obi/knot/left/thin/green.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/green.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/green.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/green.png"  [CHECKED]>
     <span>green</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_lavender">
-    <input type="radio" id="sash_tie-Obi_Knot_lavender" name="sash_tie" parentName="Obi Knot" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/lavender.png" data-layer_1_female="torso/waist/obi_knot/universal/female/lavender.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/lavender.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/lavender.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/lavender.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_lavender">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_lavender" name="sash_tie" parentName="Obi Knot Left" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/lavender.png" data-layer_1_female="torso/waist/obi/knot/left/thin/lavender.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/lavender.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/lavender.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/lavender.png"  [CHECKED]>
     <span>lavender</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_leather">
-    <input type="radio" id="sash_tie-Obi_Knot_leather" name="sash_tie" parentName="Obi Knot" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/leather.png" data-layer_1_female="torso/waist/obi_knot/universal/female/leather.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/leather.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/leather.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/leather.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_leather">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_leather" name="sash_tie" parentName="Obi Knot Left" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/leather.png" data-layer_1_female="torso/waist/obi/knot/left/thin/leather.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/leather.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/leather.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/leather.png"  [CHECKED]>
     <span>leather</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_maroon">
-    <input type="radio" id="sash_tie-Obi_Knot_maroon" name="sash_tie" parentName="Obi Knot" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/maroon.png" data-layer_1_female="torso/waist/obi_knot/universal/female/maroon.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/maroon.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/maroon.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/maroon.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_maroon">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_maroon" name="sash_tie" parentName="Obi Knot Left" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/maroon.png" data-layer_1_female="torso/waist/obi/knot/left/thin/maroon.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/maroon.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/maroon.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/maroon.png"  [CHECKED]>
     <span>maroon</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_navy">
-    <input type="radio" id="sash_tie-Obi_Knot_navy" name="sash_tie" parentName="Obi Knot" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/navy.png" data-layer_1_female="torso/waist/obi_knot/universal/female/navy.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/navy.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/navy.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/navy.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_navy">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_navy" name="sash_tie" parentName="Obi Knot Left" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/navy.png" data-layer_1_female="torso/waist/obi/knot/left/thin/navy.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/navy.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/navy.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/navy.png"  [CHECKED]>
     <span>navy</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_orange">
-    <input type="radio" id="sash_tie-Obi_Knot_orange" name="sash_tie" parentName="Obi Knot" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/orange.png" data-layer_1_female="torso/waist/obi_knot/universal/female/orange.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/orange.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/orange.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/orange.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_orange">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_orange" name="sash_tie" parentName="Obi Knot Left" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/orange.png" data-layer_1_female="torso/waist/obi/knot/left/thin/orange.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/orange.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/orange.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/orange.png"  [CHECKED]>
     <span>orange</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_pink">
-    <input type="radio" id="sash_tie-Obi_Knot_pink" name="sash_tie" parentName="Obi Knot" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/pink.png" data-layer_1_female="torso/waist/obi_knot/universal/female/pink.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/pink.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/pink.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/pink.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_pink">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_pink" name="sash_tie" parentName="Obi Knot Left" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/pink.png" data-layer_1_female="torso/waist/obi/knot/left/thin/pink.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/pink.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/pink.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/pink.png"  [CHECKED]>
     <span>pink</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_purple">
-    <input type="radio" id="sash_tie-Obi_Knot_purple" name="sash_tie" parentName="Obi Knot" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/purple.png" data-layer_1_female="torso/waist/obi_knot/universal/female/purple.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/purple.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/purple.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/purple.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_purple">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_purple" name="sash_tie" parentName="Obi Knot Left" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/purple.png" data-layer_1_female="torso/waist/obi/knot/left/thin/purple.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/purple.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/purple.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/purple.png"  [CHECKED]>
     <span>purple</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_red">
-    <input type="radio" id="sash_tie-Obi_Knot_red" name="sash_tie" parentName="Obi Knot" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/red.png" data-layer_1_female="torso/waist/obi_knot/universal/female/red.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/red.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/red.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/red.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_red">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_red" name="sash_tie" parentName="Obi Knot Left" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/red.png" data-layer_1_female="torso/waist/obi/knot/left/thin/red.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/red.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/red.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/red.png"  [CHECKED]>
     <span>red</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_rose">
-    <input type="radio" id="sash_tie-Obi_Knot_rose" name="sash_tie" parentName="Obi Knot" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/rose.png" data-layer_1_female="torso/waist/obi_knot/universal/female/rose.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/rose.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/rose.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/rose.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_rose">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_rose" name="sash_tie" parentName="Obi Knot Left" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/rose.png" data-layer_1_female="torso/waist/obi/knot/left/thin/rose.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/rose.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/rose.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/rose.png"  [CHECKED]>
     <span>rose</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_sky">
-    <input type="radio" id="sash_tie-Obi_Knot_sky" name="sash_tie" parentName="Obi Knot" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/sky.png" data-layer_1_female="torso/waist/obi_knot/universal/female/sky.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/sky.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/sky.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/sky.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_sky">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_sky" name="sash_tie" parentName="Obi Knot Left" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/sky.png" data-layer_1_female="torso/waist/obi/knot/left/thin/sky.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/sky.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/sky.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/sky.png"  [CHECKED]>
     <span>sky</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_slate">
-    <input type="radio" id="sash_tie-Obi_Knot_slate" name="sash_tie" parentName="Obi Knot" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/slate.png" data-layer_1_female="torso/waist/obi_knot/universal/female/slate.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/slate.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/slate.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/slate.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_slate">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_slate" name="sash_tie" parentName="Obi Knot Left" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/slate.png" data-layer_1_female="torso/waist/obi/knot/left/thin/slate.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/slate.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/slate.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/slate.png"  [CHECKED]>
     <span>slate</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_tan">
-    <input type="radio" id="sash_tie-Obi_Knot_tan" name="sash_tie" parentName="Obi Knot" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/tan.png" data-layer_1_female="torso/waist/obi_knot/universal/female/tan.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/tan.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/tan.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/tan.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_tan">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_tan" name="sash_tie" parentName="Obi Knot Left" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/tan.png" data-layer_1_female="torso/waist/obi/knot/left/thin/tan.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/tan.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/tan.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/tan.png"  [CHECKED]>
     <span>tan</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_teal">
-    <input type="radio" id="sash_tie-Obi_Knot_teal" name="sash_tie" parentName="Obi Knot" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/teal.png" data-layer_1_female="torso/waist/obi_knot/universal/female/teal.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/teal.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/teal.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/teal.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_teal">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_teal" name="sash_tie" parentName="Obi Knot Left" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/teal.png" data-layer_1_female="torso/waist/obi/knot/left/thin/teal.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/teal.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/teal.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/teal.png"  [CHECKED]>
     <span>teal</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_walnut">
-    <input type="radio" id="sash_tie-Obi_Knot_walnut" name="sash_tie" parentName="Obi Knot" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/walnut.png" data-layer_1_female="torso/waist/obi_knot/universal/female/walnut.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/walnut.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/walnut.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/walnut.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_walnut">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_walnut" name="sash_tie" parentName="Obi Knot Left" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/walnut.png" data-layer_1_female="torso/waist/obi/knot/left/thin/walnut.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/walnut.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/walnut.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/walnut.png"  [CHECKED]>
     <span>walnut</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_white">
-    <input type="radio" id="sash_tie-Obi_Knot_white" name="sash_tie" parentName="Obi Knot" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/white.png" data-layer_1_female="torso/waist/obi_knot/universal/female/white.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/white.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/white.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/white.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_white">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_white" name="sash_tie" parentName="Obi Knot Left" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/white.png" data-layer_1_female="torso/waist/obi/knot/left/thin/white.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/white.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/white.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/white.png"  [CHECKED]>
     <span>white</span>
   </label>
 </li>
 <li>
-  <label for="sash_tie-Obi_Knot_yellow">
-    <input type="radio" id="sash_tie-Obi_Knot_yellow" name="sash_tie" parentName="Obi Knot" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi_knot/universal/male/yellow.png" data-layer_1_female="torso/waist/obi_knot/universal/female/yellow.png" data-layer_1_teen="torso/waist/obi_knot/universal/male/yellow.png" data-layer_1_muscular="torso/waist/obi_knot/universal/male/yellow.png" data-layer_1_pregnant="torso/waist/obi_knot/universal/female/yellow.png"  [CHECKED]>
+  <label for="sash_tie-Obi_Knot_Left_yellow">
+    <input type="radio" id="sash_tie-Obi_Knot_Left_yellow" name="sash_tie" parentName="Obi Knot Left" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/left/male/yellow.png" data-layer_1_female="torso/waist/obi/knot/left/thin/yellow.png" data-layer_1_teen="torso/waist/obi/knot/left/thin/yellow.png" data-layer_1_muscular="torso/waist/obi/knot/left/male/yellow.png" data-layer_1_pregnant="torso/waist/obi/knot/left/thin/yellow.png"  [CHECKED]>
     <span>yellow</span>
   </label>
 </li>
 </ul></li>
+<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering,idle,jump,run,sit,emote,climb,combat,1h_slash,1h_backslash,1h_halfslash"><span class="condensed">Obi Knot Right</span><ul><li><input type="radio" id="sash_tie-none" name="sash_tie"> <label for="sash_tie-none">No sash_tie</label></li><li>
+  <label for="sash_tie-Obi_Knot_Right_black">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_black" name="sash_tie" parentName="Obi Knot Right" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/black.png" data-layer_1_female="torso/waist/obi/knot/right/thin/black.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/black.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/black.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/black.png"  [CHECKED]>
+    <span>black</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_blue">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_blue" name="sash_tie" parentName="Obi Knot Right" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/blue.png" data-layer_1_female="torso/waist/obi/knot/right/thin/blue.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/blue.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/blue.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/blue.png"  [CHECKED]>
+    <span>blue</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_bluegray">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_bluegray" name="sash_tie" parentName="Obi Knot Right" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/bluegray.png" data-layer_1_female="torso/waist/obi/knot/right/thin/bluegray.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/bluegray.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/bluegray.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/bluegray.png"  [CHECKED]>
+    <span>bluegray</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_brown">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_brown" name="sash_tie" parentName="Obi Knot Right" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/brown.png" data-layer_1_female="torso/waist/obi/knot/right/thin/brown.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/brown.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/brown.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/brown.png"  [CHECKED]>
+    <span>brown</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_charcoal">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_charcoal" name="sash_tie" parentName="Obi Knot Right" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/charcoal.png" data-layer_1_female="torso/waist/obi/knot/right/thin/charcoal.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/charcoal.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/charcoal.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/charcoal.png"  [CHECKED]>
+    <span>charcoal</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_forest">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_forest" name="sash_tie" parentName="Obi Knot Right" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/forest.png" data-layer_1_female="torso/waist/obi/knot/right/thin/forest.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/forest.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/forest.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/forest.png"  [CHECKED]>
+    <span>forest</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_gray">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_gray" name="sash_tie" parentName="Obi Knot Right" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/gray.png" data-layer_1_female="torso/waist/obi/knot/right/thin/gray.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/gray.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/gray.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/gray.png"  [CHECKED]>
+    <span>gray</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_green">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_green" name="sash_tie" parentName="Obi Knot Right" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/green.png" data-layer_1_female="torso/waist/obi/knot/right/thin/green.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/green.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/green.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/green.png"  [CHECKED]>
+    <span>green</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_lavender">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_lavender" name="sash_tie" parentName="Obi Knot Right" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/lavender.png" data-layer_1_female="torso/waist/obi/knot/right/thin/lavender.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/lavender.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/lavender.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/lavender.png"  [CHECKED]>
+    <span>lavender</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_leather">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_leather" name="sash_tie" parentName="Obi Knot Right" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/leather.png" data-layer_1_female="torso/waist/obi/knot/right/thin/leather.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/leather.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/leather.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/leather.png"  [CHECKED]>
+    <span>leather</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_maroon">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_maroon" name="sash_tie" parentName="Obi Knot Right" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/maroon.png" data-layer_1_female="torso/waist/obi/knot/right/thin/maroon.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/maroon.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/maroon.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/maroon.png"  [CHECKED]>
+    <span>maroon</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_navy">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_navy" name="sash_tie" parentName="Obi Knot Right" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/navy.png" data-layer_1_female="torso/waist/obi/knot/right/thin/navy.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/navy.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/navy.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/navy.png"  [CHECKED]>
+    <span>navy</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_orange">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_orange" name="sash_tie" parentName="Obi Knot Right" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/orange.png" data-layer_1_female="torso/waist/obi/knot/right/thin/orange.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/orange.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/orange.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/orange.png"  [CHECKED]>
+    <span>orange</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_pink">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_pink" name="sash_tie" parentName="Obi Knot Right" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/pink.png" data-layer_1_female="torso/waist/obi/knot/right/thin/pink.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/pink.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/pink.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/pink.png"  [CHECKED]>
+    <span>pink</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_purple">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_purple" name="sash_tie" parentName="Obi Knot Right" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/purple.png" data-layer_1_female="torso/waist/obi/knot/right/thin/purple.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/purple.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/purple.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/purple.png"  [CHECKED]>
+    <span>purple</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_red">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_red" name="sash_tie" parentName="Obi Knot Right" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/red.png" data-layer_1_female="torso/waist/obi/knot/right/thin/red.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/red.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/red.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/red.png"  [CHECKED]>
+    <span>red</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_rose">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_rose" name="sash_tie" parentName="Obi Knot Right" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/rose.png" data-layer_1_female="torso/waist/obi/knot/right/thin/rose.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/rose.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/rose.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/rose.png"  [CHECKED]>
+    <span>rose</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_sky">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_sky" name="sash_tie" parentName="Obi Knot Right" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/sky.png" data-layer_1_female="torso/waist/obi/knot/right/thin/sky.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/sky.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/sky.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/sky.png"  [CHECKED]>
+    <span>sky</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_slate">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_slate" name="sash_tie" parentName="Obi Knot Right" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/slate.png" data-layer_1_female="torso/waist/obi/knot/right/thin/slate.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/slate.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/slate.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/slate.png"  [CHECKED]>
+    <span>slate</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_tan">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_tan" name="sash_tie" parentName="Obi Knot Right" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/tan.png" data-layer_1_female="torso/waist/obi/knot/right/thin/tan.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/tan.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/tan.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/tan.png"  [CHECKED]>
+    <span>tan</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_teal">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_teal" name="sash_tie" parentName="Obi Knot Right" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/teal.png" data-layer_1_female="torso/waist/obi/knot/right/thin/teal.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/teal.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/teal.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/teal.png"  [CHECKED]>
+    <span>teal</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_walnut">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_walnut" name="sash_tie" parentName="Obi Knot Right" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/walnut.png" data-layer_1_female="torso/waist/obi/knot/right/thin/walnut.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/walnut.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/walnut.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/walnut.png"  [CHECKED]>
+    <span>walnut</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_white">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_white" name="sash_tie" parentName="Obi Knot Right" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/white.png" data-layer_1_female="torso/waist/obi/knot/right/thin/white.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/white.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/white.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/white.png"  [CHECKED]>
+    <span>white</span>
+  </label>
+</li>
+<li>
+  <label for="sash_tie-Obi_Knot_Right_yellow">
+    <input type="radio" id="sash_tie-Obi_Knot_Right_yellow" name="sash_tie" parentName="Obi Knot Right" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=66 data-layer_1_male="torso/waist/obi/knot/right/male/yellow.png" data-layer_1_female="torso/waist/obi/knot/right/thin/yellow.png" data-layer_1_teen="torso/waist/obi/knot/right/thin/yellow.png" data-layer_1_muscular="torso/waist/obi/knot/right/male/yellow.png" data-layer_1_pregnant="torso/waist/obi/knot/right/thin/yellow.png"  [CHECKED]>
+    <span>yellow</span>
+  </label>
+</li>
+</ul></li>
+							</ul>
+						</li>
 					</ul>
 				</li>
 
@@ -60525,147 +60677,147 @@
   </label>
 </li>
 </ul></li>
-<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering"><span class="condensed">Tabi Socks</span><ul><li><input type="radio" id="socks-none" name="socks"> <label for="socks-none">No socks</label></li><li>
+<li data-required="male,female,teen,muscular,pregnant" data-animations="spellcast,thrust,walk,slash,shoot,hurt,watering,idle,jump,run,sit,emote,climb,combat,1h_slash,1h_backslash,1h_halfslash"><span class="condensed">Tabi Socks</span><ul><li><input type="radio" id="socks-none" name="socks"> <label for="socks-none">No socks</label></li><li>
   <label for="socks-Tabi_Socks_black">
-    <input type="radio" id="socks-Tabi_Socks_black" name="socks" parentName="Tabi Socks" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/black.png" data-layer_1_female="feet/socks/tabi/universal/female/black.png" data-layer_1_teen="feet/socks/tabi/universal/female/black.png" data-layer_1_muscular="feet/socks/tabi/universal/male/black.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/black.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_black" name="socks" parentName="Tabi Socks" variant="black" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/black.png" data-layer_1_female="feet/socks/tabi/thin/black.png" data-layer_1_teen="feet/socks/tabi/thin/black.png" data-layer_1_muscular="feet/socks/tabi/male/black.png" data-layer_1_pregnant="feet/socks/tabi/thin/black.png"  [CHECKED]>
     <span>black</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_blue">
-    <input type="radio" id="socks-Tabi_Socks_blue" name="socks" parentName="Tabi Socks" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/blue.png" data-layer_1_female="feet/socks/tabi/universal/female/blue.png" data-layer_1_teen="feet/socks/tabi/universal/female/blue.png" data-layer_1_muscular="feet/socks/tabi/universal/male/blue.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/blue.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_blue" name="socks" parentName="Tabi Socks" variant="blue" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/blue.png" data-layer_1_female="feet/socks/tabi/thin/blue.png" data-layer_1_teen="feet/socks/tabi/thin/blue.png" data-layer_1_muscular="feet/socks/tabi/male/blue.png" data-layer_1_pregnant="feet/socks/tabi/thin/blue.png"  [CHECKED]>
     <span>blue</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_bluegray">
-    <input type="radio" id="socks-Tabi_Socks_bluegray" name="socks" parentName="Tabi Socks" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/bluegray.png" data-layer_1_female="feet/socks/tabi/universal/female/bluegray.png" data-layer_1_teen="feet/socks/tabi/universal/female/bluegray.png" data-layer_1_muscular="feet/socks/tabi/universal/male/bluegray.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/bluegray.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_bluegray" name="socks" parentName="Tabi Socks" variant="bluegray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/bluegray.png" data-layer_1_female="feet/socks/tabi/thin/bluegray.png" data-layer_1_teen="feet/socks/tabi/thin/bluegray.png" data-layer_1_muscular="feet/socks/tabi/male/bluegray.png" data-layer_1_pregnant="feet/socks/tabi/thin/bluegray.png"  [CHECKED]>
     <span>bluegray</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_brown">
-    <input type="radio" id="socks-Tabi_Socks_brown" name="socks" parentName="Tabi Socks" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/brown.png" data-layer_1_female="feet/socks/tabi/universal/female/brown.png" data-layer_1_teen="feet/socks/tabi/universal/female/brown.png" data-layer_1_muscular="feet/socks/tabi/universal/male/brown.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/brown.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_brown" name="socks" parentName="Tabi Socks" variant="brown" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/brown.png" data-layer_1_female="feet/socks/tabi/thin/brown.png" data-layer_1_teen="feet/socks/tabi/thin/brown.png" data-layer_1_muscular="feet/socks/tabi/male/brown.png" data-layer_1_pregnant="feet/socks/tabi/thin/brown.png"  [CHECKED]>
     <span>brown</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_charcoal">
-    <input type="radio" id="socks-Tabi_Socks_charcoal" name="socks" parentName="Tabi Socks" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/charcoal.png" data-layer_1_female="feet/socks/tabi/universal/female/charcoal.png" data-layer_1_teen="feet/socks/tabi/universal/female/charcoal.png" data-layer_1_muscular="feet/socks/tabi/universal/male/charcoal.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/charcoal.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_charcoal" name="socks" parentName="Tabi Socks" variant="charcoal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/charcoal.png" data-layer_1_female="feet/socks/tabi/thin/charcoal.png" data-layer_1_teen="feet/socks/tabi/thin/charcoal.png" data-layer_1_muscular="feet/socks/tabi/male/charcoal.png" data-layer_1_pregnant="feet/socks/tabi/thin/charcoal.png"  [CHECKED]>
     <span>charcoal</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_forest">
-    <input type="radio" id="socks-Tabi_Socks_forest" name="socks" parentName="Tabi Socks" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/forest.png" data-layer_1_female="feet/socks/tabi/universal/female/forest.png" data-layer_1_teen="feet/socks/tabi/universal/female/forest.png" data-layer_1_muscular="feet/socks/tabi/universal/male/forest.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/forest.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_forest" name="socks" parentName="Tabi Socks" variant="forest" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/forest.png" data-layer_1_female="feet/socks/tabi/thin/forest.png" data-layer_1_teen="feet/socks/tabi/thin/forest.png" data-layer_1_muscular="feet/socks/tabi/male/forest.png" data-layer_1_pregnant="feet/socks/tabi/thin/forest.png"  [CHECKED]>
     <span>forest</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_gray">
-    <input type="radio" id="socks-Tabi_Socks_gray" name="socks" parentName="Tabi Socks" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/gray.png" data-layer_1_female="feet/socks/tabi/universal/female/gray.png" data-layer_1_teen="feet/socks/tabi/universal/female/gray.png" data-layer_1_muscular="feet/socks/tabi/universal/male/gray.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/gray.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_gray" name="socks" parentName="Tabi Socks" variant="gray" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/gray.png" data-layer_1_female="feet/socks/tabi/thin/gray.png" data-layer_1_teen="feet/socks/tabi/thin/gray.png" data-layer_1_muscular="feet/socks/tabi/male/gray.png" data-layer_1_pregnant="feet/socks/tabi/thin/gray.png"  [CHECKED]>
     <span>gray</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_green">
-    <input type="radio" id="socks-Tabi_Socks_green" name="socks" parentName="Tabi Socks" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/green.png" data-layer_1_female="feet/socks/tabi/universal/female/green.png" data-layer_1_teen="feet/socks/tabi/universal/female/green.png" data-layer_1_muscular="feet/socks/tabi/universal/male/green.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/green.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_green" name="socks" parentName="Tabi Socks" variant="green" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/green.png" data-layer_1_female="feet/socks/tabi/thin/green.png" data-layer_1_teen="feet/socks/tabi/thin/green.png" data-layer_1_muscular="feet/socks/tabi/male/green.png" data-layer_1_pregnant="feet/socks/tabi/thin/green.png"  [CHECKED]>
     <span>green</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_lavender">
-    <input type="radio" id="socks-Tabi_Socks_lavender" name="socks" parentName="Tabi Socks" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/lavender.png" data-layer_1_female="feet/socks/tabi/universal/female/lavender.png" data-layer_1_teen="feet/socks/tabi/universal/female/lavender.png" data-layer_1_muscular="feet/socks/tabi/universal/male/lavender.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/lavender.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_lavender" name="socks" parentName="Tabi Socks" variant="lavender" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/lavender.png" data-layer_1_female="feet/socks/tabi/thin/lavender.png" data-layer_1_teen="feet/socks/tabi/thin/lavender.png" data-layer_1_muscular="feet/socks/tabi/male/lavender.png" data-layer_1_pregnant="feet/socks/tabi/thin/lavender.png"  [CHECKED]>
     <span>lavender</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_leather">
-    <input type="radio" id="socks-Tabi_Socks_leather" name="socks" parentName="Tabi Socks" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/leather.png" data-layer_1_female="feet/socks/tabi/universal/female/leather.png" data-layer_1_teen="feet/socks/tabi/universal/female/leather.png" data-layer_1_muscular="feet/socks/tabi/universal/male/leather.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/leather.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_leather" name="socks" parentName="Tabi Socks" variant="leather" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/leather.png" data-layer_1_female="feet/socks/tabi/thin/leather.png" data-layer_1_teen="feet/socks/tabi/thin/leather.png" data-layer_1_muscular="feet/socks/tabi/male/leather.png" data-layer_1_pregnant="feet/socks/tabi/thin/leather.png"  [CHECKED]>
     <span>leather</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_maroon">
-    <input type="radio" id="socks-Tabi_Socks_maroon" name="socks" parentName="Tabi Socks" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/maroon.png" data-layer_1_female="feet/socks/tabi/universal/female/maroon.png" data-layer_1_teen="feet/socks/tabi/universal/female/maroon.png" data-layer_1_muscular="feet/socks/tabi/universal/male/maroon.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/maroon.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_maroon" name="socks" parentName="Tabi Socks" variant="maroon" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/maroon.png" data-layer_1_female="feet/socks/tabi/thin/maroon.png" data-layer_1_teen="feet/socks/tabi/thin/maroon.png" data-layer_1_muscular="feet/socks/tabi/male/maroon.png" data-layer_1_pregnant="feet/socks/tabi/thin/maroon.png"  [CHECKED]>
     <span>maroon</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_navy">
-    <input type="radio" id="socks-Tabi_Socks_navy" name="socks" parentName="Tabi Socks" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/navy.png" data-layer_1_female="feet/socks/tabi/universal/female/navy.png" data-layer_1_teen="feet/socks/tabi/universal/female/navy.png" data-layer_1_muscular="feet/socks/tabi/universal/male/navy.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/navy.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_navy" name="socks" parentName="Tabi Socks" variant="navy" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/navy.png" data-layer_1_female="feet/socks/tabi/thin/navy.png" data-layer_1_teen="feet/socks/tabi/thin/navy.png" data-layer_1_muscular="feet/socks/tabi/male/navy.png" data-layer_1_pregnant="feet/socks/tabi/thin/navy.png"  [CHECKED]>
     <span>navy</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_orange">
-    <input type="radio" id="socks-Tabi_Socks_orange" name="socks" parentName="Tabi Socks" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/orange.png" data-layer_1_female="feet/socks/tabi/universal/female/orange.png" data-layer_1_teen="feet/socks/tabi/universal/female/orange.png" data-layer_1_muscular="feet/socks/tabi/universal/male/orange.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/orange.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_orange" name="socks" parentName="Tabi Socks" variant="orange" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/orange.png" data-layer_1_female="feet/socks/tabi/thin/orange.png" data-layer_1_teen="feet/socks/tabi/thin/orange.png" data-layer_1_muscular="feet/socks/tabi/male/orange.png" data-layer_1_pregnant="feet/socks/tabi/thin/orange.png"  [CHECKED]>
     <span>orange</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_pink">
-    <input type="radio" id="socks-Tabi_Socks_pink" name="socks" parentName="Tabi Socks" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/pink.png" data-layer_1_female="feet/socks/tabi/universal/female/pink.png" data-layer_1_teen="feet/socks/tabi/universal/female/pink.png" data-layer_1_muscular="feet/socks/tabi/universal/male/pink.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/pink.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_pink" name="socks" parentName="Tabi Socks" variant="pink" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/pink.png" data-layer_1_female="feet/socks/tabi/thin/pink.png" data-layer_1_teen="feet/socks/tabi/thin/pink.png" data-layer_1_muscular="feet/socks/tabi/male/pink.png" data-layer_1_pregnant="feet/socks/tabi/thin/pink.png"  [CHECKED]>
     <span>pink</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_purple">
-    <input type="radio" id="socks-Tabi_Socks_purple" name="socks" parentName="Tabi Socks" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/purple.png" data-layer_1_female="feet/socks/tabi/universal/female/purple.png" data-layer_1_teen="feet/socks/tabi/universal/female/purple.png" data-layer_1_muscular="feet/socks/tabi/universal/male/purple.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/purple.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_purple" name="socks" parentName="Tabi Socks" variant="purple" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/purple.png" data-layer_1_female="feet/socks/tabi/thin/purple.png" data-layer_1_teen="feet/socks/tabi/thin/purple.png" data-layer_1_muscular="feet/socks/tabi/male/purple.png" data-layer_1_pregnant="feet/socks/tabi/thin/purple.png"  [CHECKED]>
     <span>purple</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_red">
-    <input type="radio" id="socks-Tabi_Socks_red" name="socks" parentName="Tabi Socks" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/red.png" data-layer_1_female="feet/socks/tabi/universal/female/red.png" data-layer_1_teen="feet/socks/tabi/universal/female/red.png" data-layer_1_muscular="feet/socks/tabi/universal/male/red.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/red.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_red" name="socks" parentName="Tabi Socks" variant="red" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/red.png" data-layer_1_female="feet/socks/tabi/thin/red.png" data-layer_1_teen="feet/socks/tabi/thin/red.png" data-layer_1_muscular="feet/socks/tabi/male/red.png" data-layer_1_pregnant="feet/socks/tabi/thin/red.png"  [CHECKED]>
     <span>red</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_rose">
-    <input type="radio" id="socks-Tabi_Socks_rose" name="socks" parentName="Tabi Socks" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/rose.png" data-layer_1_female="feet/socks/tabi/universal/female/rose.png" data-layer_1_teen="feet/socks/tabi/universal/female/rose.png" data-layer_1_muscular="feet/socks/tabi/universal/male/rose.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/rose.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_rose" name="socks" parentName="Tabi Socks" variant="rose" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/rose.png" data-layer_1_female="feet/socks/tabi/thin/rose.png" data-layer_1_teen="feet/socks/tabi/thin/rose.png" data-layer_1_muscular="feet/socks/tabi/male/rose.png" data-layer_1_pregnant="feet/socks/tabi/thin/rose.png"  [CHECKED]>
     <span>rose</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_sky">
-    <input type="radio" id="socks-Tabi_Socks_sky" name="socks" parentName="Tabi Socks" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/sky.png" data-layer_1_female="feet/socks/tabi/universal/female/sky.png" data-layer_1_teen="feet/socks/tabi/universal/female/sky.png" data-layer_1_muscular="feet/socks/tabi/universal/male/sky.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/sky.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_sky" name="socks" parentName="Tabi Socks" variant="sky" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/sky.png" data-layer_1_female="feet/socks/tabi/thin/sky.png" data-layer_1_teen="feet/socks/tabi/thin/sky.png" data-layer_1_muscular="feet/socks/tabi/male/sky.png" data-layer_1_pregnant="feet/socks/tabi/thin/sky.png"  [CHECKED]>
     <span>sky</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_slate">
-    <input type="radio" id="socks-Tabi_Socks_slate" name="socks" parentName="Tabi Socks" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/slate.png" data-layer_1_female="feet/socks/tabi/universal/female/slate.png" data-layer_1_teen="feet/socks/tabi/universal/female/slate.png" data-layer_1_muscular="feet/socks/tabi/universal/male/slate.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/slate.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_slate" name="socks" parentName="Tabi Socks" variant="slate" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/slate.png" data-layer_1_female="feet/socks/tabi/thin/slate.png" data-layer_1_teen="feet/socks/tabi/thin/slate.png" data-layer_1_muscular="feet/socks/tabi/male/slate.png" data-layer_1_pregnant="feet/socks/tabi/thin/slate.png"  [CHECKED]>
     <span>slate</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_tan">
-    <input type="radio" id="socks-Tabi_Socks_tan" name="socks" parentName="Tabi Socks" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/tan.png" data-layer_1_female="feet/socks/tabi/universal/female/tan.png" data-layer_1_teen="feet/socks/tabi/universal/female/tan.png" data-layer_1_muscular="feet/socks/tabi/universal/male/tan.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/tan.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_tan" name="socks" parentName="Tabi Socks" variant="tan" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/tan.png" data-layer_1_female="feet/socks/tabi/thin/tan.png" data-layer_1_teen="feet/socks/tabi/thin/tan.png" data-layer_1_muscular="feet/socks/tabi/male/tan.png" data-layer_1_pregnant="feet/socks/tabi/thin/tan.png"  [CHECKED]>
     <span>tan</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_teal">
-    <input type="radio" id="socks-Tabi_Socks_teal" name="socks" parentName="Tabi Socks" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/teal.png" data-layer_1_female="feet/socks/tabi/universal/female/teal.png" data-layer_1_teen="feet/socks/tabi/universal/female/teal.png" data-layer_1_muscular="feet/socks/tabi/universal/male/teal.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/teal.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_teal" name="socks" parentName="Tabi Socks" variant="teal" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/teal.png" data-layer_1_female="feet/socks/tabi/thin/teal.png" data-layer_1_teen="feet/socks/tabi/thin/teal.png" data-layer_1_muscular="feet/socks/tabi/male/teal.png" data-layer_1_pregnant="feet/socks/tabi/thin/teal.png"  [CHECKED]>
     <span>teal</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_walnut">
-    <input type="radio" id="socks-Tabi_Socks_walnut" name="socks" parentName="Tabi Socks" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/walnut.png" data-layer_1_female="feet/socks/tabi/universal/female/walnut.png" data-layer_1_teen="feet/socks/tabi/universal/female/walnut.png" data-layer_1_muscular="feet/socks/tabi/universal/male/walnut.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/walnut.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_walnut" name="socks" parentName="Tabi Socks" variant="walnut" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/walnut.png" data-layer_1_female="feet/socks/tabi/thin/walnut.png" data-layer_1_teen="feet/socks/tabi/thin/walnut.png" data-layer_1_muscular="feet/socks/tabi/male/walnut.png" data-layer_1_pregnant="feet/socks/tabi/thin/walnut.png"  [CHECKED]>
     <span>walnut</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_white">
-    <input type="radio" id="socks-Tabi_Socks_white" name="socks" parentName="Tabi Socks" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/white.png" data-layer_1_female="feet/socks/tabi/universal/female/white.png" data-layer_1_teen="feet/socks/tabi/universal/female/white.png" data-layer_1_muscular="feet/socks/tabi/universal/male/white.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/white.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_white" name="socks" parentName="Tabi Socks" variant="white" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/white.png" data-layer_1_female="feet/socks/tabi/thin/white.png" data-layer_1_teen="feet/socks/tabi/thin/white.png" data-layer_1_muscular="feet/socks/tabi/male/white.png" data-layer_1_pregnant="feet/socks/tabi/thin/white.png"  [CHECKED]>
     <span>white</span>
   </label>
 </li>
 <li>
   <label for="socks-Tabi_Socks_yellow">
-    <input type="radio" id="socks-Tabi_Socks_yellow" name="socks" parentName="Tabi Socks" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/universal/male/yellow.png" data-layer_1_female="feet/socks/tabi/universal/female/yellow.png" data-layer_1_teen="feet/socks/tabi/universal/female/yellow.png" data-layer_1_muscular="feet/socks/tabi/universal/male/yellow.png" data-layer_1_pregnant="feet/socks/tabi/universal/female/yellow.png"  [CHECKED]>
+    <input type="radio" id="socks-Tabi_Socks_yellow" name="socks" parentName="Tabi Socks" variant="yellow" matchBodyColor="false" data-preview_row=10 data-preview_column=0 data-preview_x_offset=0 data-preview_y_offset=0 data-layer_1_zpos=14 data-layer_1_male="feet/socks/tabi/male/yellow.png" data-layer_1_female="feet/socks/tabi/thin/yellow.png" data-layer_1_teen="feet/socks/tabi/thin/yellow.png" data-layer_1_muscular="feet/socks/tabi/male/yellow.png" data-layer_1_pregnant="feet/socks/tabi/thin/yellow.png"  [CHECKED]>
     <span>yellow</span>
   </label>
 </li>
