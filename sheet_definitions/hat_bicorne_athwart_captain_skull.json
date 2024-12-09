@@ -1,13 +1,13 @@
 {
-  "name": "Bicorne Athwart Pirate",
-  "type_name": "hat",
+  "name": "Bicorne Athwart Captain Skull",
+  "type_name": "hat_overlay",
   "layer_1": {
-    "zPos": 130,
-    "male": "hat/pirate/bicorne/athwart/basic/adult/",
-    "muscular": "hat/pirate/bicorne/athwart/basic/adult/",
-    "female": "hat/pirate/bicorne/athwart/basic/adult/",
-    "teen": "hat/pirate/bicorne/athwart/basic/adult/",
-    "pregnant": "hat/pirate/bicorne/athwart/basic/adult/"
+    "zPos": 131,
+    "male": "hat/pirate/bicorne/athwart/captain/skull/adult/",
+    "muscular": "hat/pirate/bicorne/athwart/captain/skull/adult/",
+    "female": "hat/pirate/bicorne/athwart/captain/skull/adult/",
+    "teen": "hat/pirate/bicorne/athwart/captain/skull/adult/",
+    "pregnant": "hat/pirate/bicorne/athwart/captain/skull/adult/"
   },
   "variants": [
     "black",
