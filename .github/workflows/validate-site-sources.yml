@@ -1,4 +1,4 @@
-name: Validate index_html
+name: Validate site sources
 
 on:
   push:
@@ -7,8 +7,8 @@ on:
     branches: [ master ]
 
 jobs:
-  validate_index_html:
-    name: Validate index html
+  validate_site_sources:
+    name: Validate site sources
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -17,13 +17,13 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v3
 
-      - name: Validate HTML generation
+      - name: Validate site sources generation
         run: |
           node scripts/generate_sources.js
       - name: Assert git diff
         run: |
           if [[ `git status --porcelain` ]]; then
-            echo "Differences found after (re)generation of the index.html"
-            echo "Please refer to the README in order to learn how to generate the index.html properly."
+            echo "Differences found after (re)generation of the site sources"
+            echo "Please refer to the README in order to learn how to generate the site's sources properly."
             exit -1
           fi

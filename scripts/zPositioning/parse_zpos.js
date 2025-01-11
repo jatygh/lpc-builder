@@ -36,10 +36,10 @@ fs.readdirSync(testFolder).forEach(file => {
     }
   }
 });
-fs.writeFile('sheet_definitions/z_positions.csv', toWrite, function(err) {
+fs.writeFile('scripts/zPositioning/z_positions.csv', toWrite, function(err) {
   if (err) {
       return console.log(err);
   } else {
-      console.log('Updated!');
+      console.log('Updated z_positions.csv!');
   }
 });
