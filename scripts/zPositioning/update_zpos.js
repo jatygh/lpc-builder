@@ -1,6 +1,6 @@
 const fs = require('fs');
 
-const csv = fs.readFileSync('sheet_definitions/z_positions.csv').toString().split("\n");
+const csv = fs.readFileSync('scripts/zPositioning/z_positions.csv').toString().split("\n");
 
 fs.readdirSync('sheet_definitions').forEach(file => {
   if (!file.includes('.json')) {
@@ -17,6 +17,7 @@ fs.readdirSync('sheet_definitions').forEach(file => {
           const requiredZposition = parseInt(item.split(",")[2]);
           definition[`layer_${jdx}`].zPos = requiredZposition;
           fs.writeFileSync(`sheet_definitions/${file}`, JSON.stringify(definition, null, 2), function(err) { });
+          console.log('Updated:', file);
         }
         entryIdx += 1;
       }
