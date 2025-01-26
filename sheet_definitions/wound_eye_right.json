@@ -1,6 +1,6 @@
 {
-  "name": "Eye",
-  "type_name": "wound_eye",
+  "name": "Right Eye",
+  "type_name": "wound_eye_right",
   "layer_1": {
     "zPos": 115,
     "male": "body/wound/",
@@ -10,11 +10,30 @@
     "teen": "body/wound/"
   },
   "variants": [
-    "eye"
+    "eye_right"
+  ],
+  "animations": [
+    "spellcast",
+    "thrust",
+    "walk",
+    "slash",
+    "shoot",
+    "hurt",
+    "watering",
+    "idle",
+    "jump",
+    "run",
+    "sit",
+    "emote",
+    "climb",
+    "combat",
+    "1h_slash",
+    "1h_backslash",
+    "1h_halfslash"
   ],
   "credits": [
     {
-      "file": "body/wound/eye.png",
+      "file": "body/wound/eye_right.png",
       "notes": "",
       "authors": [
         "Benjamin K. Smith (BenCreating)",
